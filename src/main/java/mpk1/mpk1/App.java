@@ -2,6 +2,6 @@ package mpk1.mpk1;
 
 public class App {
   public static void main(String[] args) {
-    System.out.println("Hello World! from Maven");
+    System.out.println("Hello World");
   }
 }
